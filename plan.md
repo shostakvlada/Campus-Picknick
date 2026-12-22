@@ -7,5 +7,7 @@
 - Ankommen und Decken ausbreiten
 - Tanzen
 - Programmieren
+- Brettspiele spielen
+- Singen
 ## Mitbringen
 - Picknickdecke
