@@ -9,3 +9,5 @@
 - Programmieren
 ## Mitbringen
 - Picknickdecke
+- Einweggeschirr
+- Musikbox
